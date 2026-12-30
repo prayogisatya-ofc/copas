@@ -1,0 +1,11 @@
+# Hasil kompilasi
+/target/
+/bin/
+*.zip
+
+# Editor dan sistem
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/

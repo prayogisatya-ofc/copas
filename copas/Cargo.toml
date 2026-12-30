@@ -1,0 +1,13 @@
+[package]
+name = "copas"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+copas_core = { path = "../core" }
+gtk = "0.18"
+glib = "0.18"
+gdk = "0.18"
+gdk-pixbuf = "0.18"
+pango = "0.18"
+gio = "0.18"

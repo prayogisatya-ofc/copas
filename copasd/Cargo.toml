@@ -1,0 +1,9 @@
+[package]
+name = "copasd"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+copas_core = { path = "../core" }
+x11rb = { version = "0.13", features = ["xfixes"] }
+libc = "0.2"
